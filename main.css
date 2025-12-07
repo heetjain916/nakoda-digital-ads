@@ -1,0 +1,15 @@
+body{margin:0;font-family:Arial;background:#f4f7ff;color:#003C9D;}
+nav{background:#0057FF;color:white;padding:15px;display:flex;justify-content:center;font-weight:bold;}
+.hero{text-align:center;padding:60px;background:white;}
+.btn-primary{background:#0057FF;color:white;padding:12px 24px;border-radius:8px;text-decoration:none;display:inline-block;margin-top:15px;cursor:pointer;}
+.section{padding:40px;text-align:center;}
+.plan-card,.shop-card{background:white;padding:20px;border-radius:10px;box-shadow:0 4px 10px rgba(0,0,0,0.1);cursor:pointer;}
+.timeline{display:flex;gap:10px;flex-wrap:wrap;}
+.slot{background:#4D8EFF;color:white;padding:15px;border-radius:8px;cursor:pointer;}
+/* Animations */
+.fade-in{animation:fadeIn .8s ease forwards;opacity:0;}
+@keyframes fadeIn{to{opacity:1;}}
+.hover-lift{transition:transform .25s, box-shadow .25s;}
+.hover-lift:hover{transform:translateY(-6px);box-shadow:0 8px 20px rgba(0,0,0,0.15);}
+.earnings-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;}
+.promo-video video{width:100%;max-width:900px;border-radius:15px;margin-top:30px;box-shadow:0 8px 25px rgba(0,0,0,0.2);}

@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html><head><title>Book Slot | Nakoda Digital Ads</title>
+<link rel="stylesheet" href="styles/main.css"></head>
+<body>
+<nav><div class="logo">Nakoda Digital Ads | Digital Display Network</div></nav>
+<section class="section fade-in">
+<h2>Select Location</h2>
+<select><option>Market Road - Board A</option><option>Main Circle - Board B</option></select>
+<h2>Choose Slot</h2>
+<div id="timeline" class="timeline"></div>
+<h2>Select Plan</h2>
+<div class="plans">
+<div class="plan-card hover-lift" onclick="selectPlan('Basic',799)">Basic - ₹799</div>
+<div class="plan-card hover-lift" onclick="selectPlan('Standard',1499)">Standard - ₹1499</div>
+<div class="plan-card hover-lift" onclick="selectPlan('Premium',2499)">Premium - ₹2499</div>
+</div>
+<button class="btn-primary hover-lift" onclick="mockPayment()">Proceed to Payment</button>
+</section>
+<script src="scripts/script.js"></script>
+</body></html>
